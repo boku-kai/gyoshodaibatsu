@@ -1,0 +1,171 @@
+{
+ "id": "w216",
+ "repo": "gyoshodaibatsu",
+ "repository": "https://github.com/boku-kai/gyoshodaibatsu",
+ "title": "行書題跋",
+ "writer": "蘇軾",
+ "script": "行書",
+ "era": "北宋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/852928",
+   "title": "蘇東坡行書題跋",
+   "year": 1883,
+   "source": "https://dl.ndl.go.jp/pid/852928",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852928/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/852928/images/001.jpg",
+     "thumb": "ndl/852928/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/852928/R0000001",
+     "width": 3488,
+     "height": 3257,
+     "rect": [
+      408,
+      195,
+      2644,
+      2895
+     ]
+    },
+    {
+     "file": "ndl/852928/images/002.jpg",
+     "thumb": "ndl/852928/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/852928/R0000002",
+     "width": 3488,
+     "height": 3257,
+     "rect": [
+      439,
+      192,
+      2700,
+      2899
+     ]
+    },
+    {
+     "file": "ndl/852928/images/003.jpg",
+     "thumb": "ndl/852928/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/852928/R0000003",
+     "width": 3488,
+     "height": 3257,
+     "rect": [
+      401,
+      171,
+      2668,
+      2895
+     ]
+    },
+    {
+     "file": "ndl/852928/images/004.jpg",
+     "thumb": "ndl/852928/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/852928/R0000004",
+     "width": 3488,
+     "height": 3257,
+     "rect": [
+      419,
+      174,
+      2644,
+      2895
+     ]
+    },
+    {
+     "file": "ndl/852928/images/005.jpg",
+     "thumb": "ndl/852928/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/852928/R0000005",
+     "width": 3488,
+     "height": 3257,
+     "rect": [
+      443,
+      192,
+      2696,
+      2895
+     ]
+    },
+    {
+     "file": "ndl/852928/images/006.jpg",
+     "thumb": "ndl/852928/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/852928/R0000006",
+     "width": 3488,
+     "height": 3257,
+     "rect": [
+      412,
+      167,
+      2665,
+      2899
+     ]
+    },
+    {
+     "file": "ndl/852928/images/007.jpg",
+     "thumb": "ndl/852928/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/852928/R0000007",
+     "width": 3488,
+     "height": 3257,
+     "rect": [
+      419,
+      171,
+      2651,
+      2899
+     ]
+    },
+    {
+     "file": "ndl/852928/images/008.jpg",
+     "thumb": "ndl/852928/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/852928/R0000008",
+     "width": 3488,
+     "height": 3257,
+     "rect": [
+      412,
+      167,
+      2700,
+      2895
+     ]
+    },
+    {
+     "file": "ndl/852928/images/009.jpg",
+     "thumb": "ndl/852928/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/852928/R0000009",
+     "width": 3488,
+     "height": 3257,
+     "rect": [
+      398,
+      178,
+      2668,
+      2892
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 17,
+  "books": [
+   {
+    "book": "行書題跋 (1883 年の複製)",
+    "year": "1883",
+    "source": "https://dl.ndl.go.jp/pid/852928",
+    "holder": "国立国会図書館",
+    "count": 17,
+    "scripts": {
+     "行書": 17
+    }
+   }
+  ]
+ }
+}
